@@ -8,7 +8,7 @@ permalink: /about/
 ****
 
 ### Stabilizing for 1 gallon
- 1. Use 1 crushed [Campden Tablet](https://www.amazon.com/Campden-Tablets-sodium-metabisulfite-100/dp/B0064H0KC6) and gently stir, wait 24 hrs
+ 1. Use 1 crushed [Campden Tablet](https://www.amazon.com/Sodium-Metabisulfite-Campden-550mg-Tablets/dp/B07JMH97SK/) and gently stir, wait 24 hrs
  2. Add 1/2 tsp [Potassium Sorbate](https://www.amazon.com/North-Mountain-Supply-Potassium-Stabilizer/dp/B0BGQLW5NP) stir gently, wait 24 hours
  3. Your Mead is now stabilized
 
@@ -28,7 +28,7 @@ permalink: /about/
 ### Spicing
 Seems like some people add spices in primary some in secondary, so far i've only tried secondary after backsweetening.
 
- 1. Add spices to a brew bag, something like [this](https://www.walmart.com/ip/100-200-300-Mesh-Brew-Bag-w-String-Wine-Beer-Home-Brew-Coffee-Filter/205060019)
+ 1. Add spices to a brew bag, something like [this](https://www.amazon.com/Nylon-Brewing-Reusable-Straining-Cider/dp/B0GTQ5M9YQ/)
  2. Submerge in the fermenter
  3. Taste once per day until you get the desired strength
 
