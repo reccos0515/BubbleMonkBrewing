@@ -1,10 +1,10 @@
 /---
 layout: brew
 title: Orange Brew
-yield: 1 gallons
+yield: .9 gallons
 OG: 1.12
-FG: 1.0
-fermenting: true
+FG: 0.998
+fermenting: false
 brew-date: 7-11-2026
 bottle-date: TBD
 ---
@@ -15,5 +15,8 @@ bottle-date: TBD
 
 **7/26/26** - Racked the mead to an empty vessel, it's down to a 1.008 gravity but i can tell it's still off gassing from the bubble lock. Probably safe to let it clear for a couple weeks at least.
 
-
 **9/21/26** - Stabilized the mead over the last week. Racked to another empty vessel, it's down further to a 0.998 which I will assume is the final gravity. Holy crap that puts it at 16% ABV flat.
+
+**12/1/26** - Original ending gravity is 0.998 so yep starting ABV is 16% on the dot yikes. Racked again and backsweetened with 1 and 3/4 cups of honey and water. There's around .8 gallons left so the final calculation there is 14.08% which may need more sweetening after I let it set a while.
+
+For this one I sweetened it with orangeblossom honey to see if I can pack even more orange in there.
